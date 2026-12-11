@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spawn Cloud · Servidores de Minecraft Java por hora</title>
+  <meta name="description" content="Enciende tu servidor de Minecraft Java en minutos y paga solo las horas que juegas. Recargas con CoDi." />
+  <meta name="theme-color" content="#121f37" />
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ==================== Portada (sin sesión) ==================== -->
+  <div id="signed-out" hidden>
+    <header class="topbar">
+      <a class="brand" href="/"><img class="ico" src="img/icons/logo.png" width="32" height="32" alt="" /> <span>SPAWN CLOUD</span></a>
+      <span class="spacer"></span>
+      <button class="ghost" data-login>Iniciar sesión</button>
+      <button class="primary" data-signup>Crear cuenta</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="stack">
+          <h1>Tu servidor de Minecraft, listo en minutos.</h1>
+          <p class="lead">Elige tu mundo, enciende y juega con tus amigos. Pagas solo las horas que juegas,
+            desde <b>$2.50MXN la hora</b>, con saldo que recargas por CoDi desde la app de tu banco.</p>
+          <div class="row">
+            <button class="primary big" data-signup>Crear cuenta gratis</button>
+            <button class="big" data-login>Ya tengo cuenta</button>
+          </div>
+          <p class="muted small java-line"><img class="ico" src="img/icons/java.png" width="26" height="26" alt="" />Minecraft: Java Edition · 1 GB de almacenamiento gratis para tus mundos</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img class="ico" src="img/icons/world.png" alt="" />
+          <img class="ico" src="img/icons/chest.png" alt="" />
+          <img class="ico" src="img/icons/pc_alto.png" alt="" />
+          <img class="ico" src="img/icons/easy.png" alt="" />
+          <img class="ico" src="img/icons/coin.png" alt="" />
+          <img class="ico" src="img/icons/ai.png" alt="" />
+        </div>
+      </section>
+
+      <section class="card feature ai-highlight">
+        <img class="ico" src="img/icons/ai.png" width="72" height="72" alt="" />
+        <div><h3>¿Quieres un modpack rápido?</h3>
+          <p>Dile a la IA lo que quieres, por ejemplo "un modpack de acción y aventura", y ella lo arma por ti:
+            solo mods populares con versión estable y sus dependencias revisadas.
+            Hasta 15, 30 o 45 mods desde <b>$2.50MXN</b>, y solo pagas si sale bien.</p></div>
+      </section>
+
+      <section class="card feature ai-highlight discord-highlight">
+        <img class="ico" src="img/icons/chat.png" width="72" height="72" alt="" />
+        <div><h3>Tu servidor, desde Discord</h3>
+          <p>Enciende, apaga, revisa la dirección y recarga saldo con CoDi sin salir de Discord:
+            <code>/encender</code>, <code>/estado</code>, <code>/apagar</code> y <code>/recargar</code>.
+            Solo vincula tu cuenta con un código y listo.</p></div>
+      </section>
+
+      <section class="features">
+        <div class="card feature"><img class="ico" src="img/icons/coin.png" width="54" height="54" alt="" />
+          <div><h3>Pagas por hora</h3><p>El taxímetro cobra por minuto mientras está encendido. Sin mensualidades.</p></div></div>
+        <div class="card feature"><img class="ico" src="img/icons/hourglass.png" width="54" height="54" alt="" />
+          <div><h3>Se apaga solo</h3><p>Si nadie juega, guarda tu mundo y se apaga para que no gastes de más.</p></div></div>
+        <div class="card feature"><img class="ico" src="img/icons/world.png" width="54" height="54" alt="" />
+          <div><h3>Mundos persistentes</h3><p>Al apagar, tu mundo se guarda en la nube y sigue igual la próxima vez. Puedes tener hasta 5.</p></div></div>
+        <div class="card feature"><img class="ico" src="img/icons/chest.png" width="54" height="54" alt="" />
+          <div><h3>Copias de seguridad</h3><p>Automáticas o cuando quieras. Restaura cualquiera con un clic.</p></div></div>
+        <div class="card feature"><img class="ico" src="img/icons/scroll.png" width="54" height="54" alt="" />
+          <div><h3>Plantillas</h3><p>Dificultad, modo de juego, lista blanca y administradores, listos para cada partida.</p></div></div>
+        <div class="card feature"><img class="ico" src="img/icons/modpack.png" width="48" height="48" alt="" />
+          <div><h3>Vanilla o con mods</h3><p>Cualquier versión oficial de Java, o Forge con los mods que elijas de Modrinth.</p></div></div>
+      </section>
+
+      <h2 class="section-title">PLANES</h2>
+      <section class="grid three">
+        <div class="card plan-card"><img class="ico" src="img/icons/pc_basico.png" width="72" height="72" alt="" style="margin:auto" />
+          <h3>Básico</h3><p class="price">$2.50MXN/h</p><p class="small eco">Económico: $1.25MXN/h</p><p class="muted">4 GB de RAM.<br>Ideal para pocos amigos.</p></div>
+        <div class="card plan-card"><img class="ico" src="img/icons/pc_medio.png" width="72" height="72" alt="" style="margin:auto" />
+          <h3>Medio</h3><p class="price">$5.00MXN/h</p><p class="small eco">Económico: $2.50MXN/h</p><p class="muted">8 GB de RAM.<br>Para grupos y mundos más grandes.</p></div>
+        <div class="card plan-card"><img class="ico" src="img/icons/pc_alto.png" width="72" height="72" alt="" style="margin:auto" />
+          <h3>Alto</h3><p class="price">$7.50MXN/h</p><p class="small eco">Económico: $3.75MXN/h</p><p class="muted">16 GB de RAM.<br>Para comunidades y distancias de visión altas.</p></div>
+      </section>
+      <p class="muted small center">Modo económico: la mitad de precio usando capacidad ociosa disponible. Si deja de estar
+        disponible, tu servidor se apaga con aviso y guardamos tu mundo.</p>
+    </main>
+  </div>
+
+  <!-- ==================== Aplicación (con sesión) ==================== -->
+  <div id="signed-in" hidden>
+    <header class="topbar">
+      <a class="brand" href="#servidor"><img class="ico" src="img/icons/logo.png" width="32" height="32" alt="" /> <span>SPAWN CLOUD</span></a>
+      <span class="spacer"></span>
+      <a class="chip" href="#saldo" title="Recargar saldo"><img class="ico" src="img/icons/coin.png" width="18" height="18" alt="" /> <span id="balance">…</span></a>
+      <span class="email muted small" id="user-email"></span>
+      <button class="ghost" id="btn-logout">Salir</button>
+    </header>
+    <nav class="tabs">
+      <a href="#servidor" data-tab="servidor"><img class="ico" src="img/icons/server.png" width="18" height="18" alt="" />Servidor <span class="dot" id="nav-dot"></span></a>
+      <a href="#mundos" data-tab="mundos"><img class="ico" src="img/icons/world.png" width="18" height="18" alt="" />Mundos</a>
+      <a href="#modpacks" data-tab="modpacks"><img class="ico" src="img/icons/modpack.png" width="18" height="18" alt="" />Modpacks</a>
+      <a href="#plantillas" data-tab="plantillas"><img class="ico" src="img/icons/scroll.png" width="18" height="18" alt="" />Plantillas</a>
+      <a href="#saldo" data-tab="saldo"><img class="ico" src="img/icons/coin.png" width="18" height="18" alt="" />Saldo</a>
+      <a href="#discord" data-tab="discord" id="tab-discord" hidden><img class="ico" src="img/icons/chat.png" width="18" height="18" alt="" />Discord</a>
+    </nav>
+
+    <main>
+      <!-- ---------- Servidor ---------- -->
+      <section data-view="servidor">
+        <div class="view-head">
+          <img class="ico" src="img/icons/server.png" width="54" height="54" alt="" />
+          <div><h2>Tu servidor</h2><p class="status"><span class="dot" id="srv-dot"></span><span id="srv-status">…</span></p></div>
+        </div>
+
+        <div id="srv-running" class="card stack" hidden>
+          <div class="address">
+            <img class="ico" src="img/icons/pin.png" width="36" height="36" alt="" />
+            <div style="flex:1;min-width:0"><span class="muted small">Dirección para conectarte</span><br><code id="srv-address">…</code></div>
+            <button id="btn-copy">Copiar</button>
+          </div>
+          <div class="stats">
+            <div class="stat"><span>Mundo</span><b id="st-world">—</b></div>
+            <div class="stat"><span>Versión</span><b id="st-version">—</b></div>
+            <div class="stat"><span>Plantilla</span><b id="st-template">—</b></div>
+            <div class="stat"><span>Esta sesión</span><b id="st-session">—</b></div>
+            <div class="stat"><span>Tu saldo alcanza para</span><b id="st-hours">—</b></div>
+            <div class="stat"><span>Se apaga tras</span><b id="st-idle">—</b></div>
+          </div>
+          <div class="notice warn" id="srv-size-warning" hidden>
+            <img class="ico" src="img/icons/warning.png" width="32" height="32" alt="" /><div id="srv-size-text"></div>
+          </div>
+          <div><button class="danger" id="btn-stop"><img class="ico" src="img/icons/power_off.png" width="18" height="18" alt="" />Apagar y guardar mundo</button></div>
+        </div>
+
+        <div id="srv-busy" class="card notice info" hidden>
+          <img class="ico" src="img/icons/hourglass.png" width="36" height="36" alt="" />
+          <div class="grow"><b id="srv-busy-title"></b><div id="srv-busy-text"></div></div>
+          <button type="button" class="danger" id="btn-cancel" hidden>Cancelar</button>
+        </div>
+        <div id="srv-boot-error" class="card notice error" hidden>
+          <img class="ico" src="img/icons/warning.png" width="36" height="36" alt="" />
+          <div><b>Tu servidor no pudo arrancar</b><div id="srv-boot-error-text"></div>
+            <div class="small muted">Se apagó solo y tu mundo quedó como estaba.</div></div>
+        </div>
+
+        <div id="srv-interrupted" class="card notice warn" hidden>
+          <img class="ico" src="img/icons/warning.png" width="36" height="36" alt="" />
+          <div><b>Tu servidor económico se apagó</b>
+            <div>La capacidad ociosa que usaba dejó de estar disponible; pasa a veces en el modo económico.
+              Guardamos tu mundo antes de que se apagara.</div>
+            <div class="small muted">Puedes volver a encenderlo, o usar el modo estable para que no se interrumpa.</div></div>
+        </div>
+
+        <form id="srv-start-form" class="card stack" hidden>
+          <h3>Encender un servidor</h3>
+          <div class="grid two">
+            <label>Mundo <select id="srv-world"></select></label>
+            <label>Plantilla de configuración <select id="srv-template"></select></label>
+          </div>
+          <div class="notice info" id="srv-forge-note" hidden></div>
+          <div>
+            <p style="margin:0 0 8px;font-weight:600;font-size:.9rem">Modo</p>
+            <div class="picks" id="srv-modes"></div>
+          </div>
+          <div>
+            <p style="margin:0 0 8px;font-weight:600;font-size:.9rem">Plan</p>
+            <div class="picks" id="srv-plans"></div>
+          </div>
+          <div class="grid two">
+            <label>Versión de Minecraft (Java)
+              <select id="srv-version"><option value="latest">Más reciente</option></select>
+            </label>
+            <label>Apagar si nadie juega durante <select id="srv-idle"></select></label>
+          </div>
+          <div class="notice warn small" id="srv-idle-warning">
+            <img class="ico" src="img/icons/warning.png" width="22" height="22" alt="" />
+            <div>El tiempo sin jugadores se cuenta desde que enciendes, <b>incluido el arranque</b>. Si tu servidor
+              tarda más en iniciar que ese tiempo (p. ej. Forge con muchos mods), se apagará solo.
+              Elige un tiempo mayor si tu mundo tiene muchos mods.</div>
+          </div>
+          <div class="row"><button class="primary big" type="submit" id="btn-start">
+            <img class="ico" src="img/icons/power_on.png" width="18" height="18" alt="" />Encender servidor</button></div>
+        </form>
+      </section>
+
+      <!-- ---------- Mundos ---------- -->
+      <section data-view="mundos" hidden>
+        <div class="view-head">
+          <img class="ico" src="img/icons/world.png" width="54" height="54" alt="" />
+          <div><h2>Mis mundos</h2><p class="muted">Hasta 5 mundos, con sus copias de seguridad.</p></div>
+        </div>
+
+        <div class="card stack">
+          <div class="world-head">
+            <img class="ico" src="img/icons/box.png" width="36" height="36" alt="" />
+            <div class="meta"><b>Almacenamiento:</b> <span id="st-used">…</span> de <span id="st-limit">…</span>
+              <div class="muted small" id="st-detail"></div></div>
+            <button type="button" id="btn-storage-terms"><img class="ico" src="img/icons/terms.png" width="22" height="22" alt="" />Términos y condiciones</button>
+          </div>
+          <div class="bar" id="st-bar-wrap"><div id="st-bar"></div></div>
+          <div class="grid two">
+            <form id="reserve-form" class="stack">
+              <div class="row">
+                <label><span>Reservar GB adicionales <span id="st-price-info"></span></span>
+                  <input type="number" id="st-reserve-gb" min="1" max="99" step="1" value="1" placeholder="p. ej: 5" required /></label>
+                <button class="primary" type="submit">Reservar</button>
+              </div>
+            </form>
+            <form id="renew-form" class="stack" hidden>
+              <div class="row">
+                <label><span>GB a renovar al vencer <span id="st-renew-help"></span></span>
+                  <input type="number" id="st-renew-gb" min="0" step="1" placeholder="p. ej: 2" required /></label>
+                <button type="submit">Guardar</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div id="worlds"></div>
+        <form id="new-world-form" class="card stack">
+          <h3>Nuevo mundo</h3>
+          <div class="row">
+            <label>Nombre <input type="text" id="new-world-name" maxlength="40" placeholder="p. ej: Supervivencia con amigos" required /></label>
+            <label>Tipo
+              <select id="new-world-loader">
+                <option value="vanilla">Vanilla</option>
+                <option value="forge">Forge</option>
+              </select>
+            </label>
+            <label id="new-world-modpack-wrap" hidden>Modpack
+              <select id="new-world-modpack"><option value="">Sin modpack (agregar mods después)</option></select>
+            </label>
+            <label id="new-world-version-wrap">Versión de Minecraft
+              <select id="new-world-version"><option value="latest">Más reciente</option></select>
+            </label>
+          </div>
+          <p class="muted small" id="new-world-vanilla-help" style="margin:0">La versión de Minecraft queda fija para este
+            mundo: abrirlo con otra podría dañarlo.</p>
+          <p class="muted small" id="new-world-forge-help" hidden style="margin:0">Con Forge, la versión de Minecraft queda fija
+            para este mundo y necesitas el plan Medio o Alto. Los mods vienen del modpack que elijas o se agregan después desde la tarjeta del mundo.</p>
+          <div><button class="primary" type="submit"><img class="ico" src="img/icons/world.png" width="18" height="18" alt="" />Crear mundo</button></div>
+        </form>
+      </section>
+
+      <!-- ---------- Modpacks ---------- -->
+      <section data-view="modpacks" hidden>
+        <div class="view-head">
+          <img class="ico" src="img/icons/modpack.png" width="48" height="48" alt="" />
+          <div><h2>Modpacks</h2>
+            <p class="muted">Tus listas de mods de Forge. Elige una al crear un mundo y se instalan todos de una vez.
+              El mundo recibe una copia: editar el modpack después no lo cambia.</p></div>
+        </div>
+        <form id="ai-form" class="card stack ai-card" hidden>
+          <div class="world-head"><img class="ico" src="img/icons/ai.png" width="48" height="48" alt="" />
+            <div class="meta"><h3>Crear con IA <span id="ai-help"></span></h3>
+              <p class="muted small" style="margin:0">Describe tu modpack y un agente elige los mods por ti.</p></div></div>
+          <label>¿Qué modpack quieres?
+            <textarea id="ai-prompt" rows="2" minlength="10" maxlength="300" required
+                      placeholder="p. ej: Quiero un modpack de acción y aventura con jefes y mazmorras"></textarea></label>
+          <div class="picks" id="ai-sizes"></div>
+          <div class="row">
+            <label>Versión de Minecraft <select id="ai-version"></select></label>
+            <div><button class="primary" type="submit" id="ai-submit"><img class="ico" src="img/icons/ai.png" width="18" height="18" alt="" />Crear con IA</button></div>
+          </div>
+          <p class="muted small" id="ai-rules" style="margin:0"></p>
+          <div class="notice info ai-progress" id="ai-progress" hidden>
+            <img class="ico spin" src="img/icons/ai.png" width="28" height="28" alt="" />
+            <div><b id="ai-progress-title">Armando tu modpack…</b><div class="small" id="ai-progress-text"></div></div>
+          </div>
+        </form>
+        <div id="modpacks"></div>
+        <form id="new-modpack-form" class="card stack">
+          <h3>Nuevo modpack</h3>
+          <div class="row">
+            <label>Nombre <input type="text" id="new-modpack-name" maxlength="40" placeholder="p. ej: Tecnología y magia" required /></label>
+            <label>Versión de Minecraft <select id="new-modpack-version"></select></label>
+          </div>
+          <div><button class="primary" type="submit"><img class="ico" src="img/icons/modpack.png" width="18" height="18" alt="" />Crear modpack</button></div>
+        </form>
+      </section>
+
+      <!-- ---------- Plantillas ---------- -->
+      <section data-view="plantillas" hidden>
+        <div class="view-head">
+          <img class="ico" src="img/icons/scroll.png" width="54" height="54" alt="" />
+          <div><h2>Plantillas de configuración</h2>
+            <p class="muted">Al encender eliges una y se aplica con cualquier mundo. Los cambios aplican la próxima vez que enciendas.</p></div>
+        </div>
+        <div id="templates"></div>
+        <form id="new-template-form" class="card row">
+          <label>Nueva plantilla <input type="text" id="new-template-name" maxlength="40" placeholder="p. ej: Supervivencia difícil" required /></label>
+          <button class="primary" type="submit"><img class="ico" src="img/icons/scroll.png" width="18" height="18" alt="" />Crear plantilla</button>
+        </form>
+      </section>
+
+      <!-- ---------- Saldo ---------- -->
+      <section data-view="saldo" hidden>
+        <div class="view-head">
+          <img class="ico" src="img/icons/coin.png" width="54" height="54" alt="" />
+          <div><h2>Saldo</h2><p class="muted">Recarga con CoDi desde la app de tu banco. Se acredita en segundos.</p></div>
+        </div>
+        <div class="grid two">
+          <form id="recharge-form" class="card stack">
+            <h3>Recargar</h3>
+            <div class="amounts" id="amount-chips"></div>
+            <label><span class="hint" id="amount-range"></span>
+              <input type="number" id="amount" step="0.01" min="10" max="1000" value="10" placeholder="p. ej: 100" aria-label="Monto a recargar" required /></label>
+            <div class="picks two-picks" id="pay-methods">
+              <label class="pick"><input type="radio" name="pay-method" value="qr" checked />Código QR
+                <small>Lo escaneas con la app de tu banco. También te llega por correo.</small></label>
+              <label class="pick"><input type="radio" name="pay-method" value="phone" />Número de celular
+                <small>Te llega la solicitud de cobro a la app de tu banco.</small></label>
+            </div>
+            <label id="phone-field" hidden>Celular con CoDi (10 dígitos)
+              <input type="tel" id="pay-phone" inputmode="numeric" maxlength="14" placeholder="p. ej: 5512345678" autocomplete="tel-national" />
+              <span class="hint warn-hint">Algunas apps, como Spin by OXXO, no reciben cobros al celular. Si el tuyo no llega, paga con código QR.</span></label>
+            <button class="primary big" type="submit" id="btn-recharge">Generar QR de pago</button>
+          </form>
+          <div class="card stack" id="charge" hidden>
+            <h3 id="charge-title">Escanea para pagar</h3>
+            <p id="charge-status" style="margin:0"></p>
+            <p id="charge-waiting" class="waiting">Esperando el pago…</p>
+            <div class="notice warn small" id="phone-help" hidden>
+              <img class="ico" src="img/icons/warning.png" width="22" height="22" alt="" />
+              <div><b>¿No te llegó?</b> Algunas apps, como Spin by OXXO, no reciben cobros al celular. En ese caso, genera un cobro con código QR.</div>
+            </div>
+            <img id="qr-image" alt="QR de cobro CoDi" hidden />
+            <p class="muted small" id="qr-help" hidden>Abre la app de tu banco, entra a CoDi y escanea el código. También te lo mandamos por correo.</p>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:8px">Historial de recargas</h3>
+          <table id="history">
+            <thead><tr><th>Fecha</th><th class="num">Monto</th><th>Estado</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p class="muted" id="history-empty" hidden>Todavía no tienes recargas.</p>
+          <button id="btn-more" hidden>Ver más</button>
+        </div>
+      </section>
+
+      <!-- ---------- Discord ---------- -->
+      <section data-view="discord" hidden>
+        <div class="view-head">
+          <img class="ico" src="img/icons/chat.png" width="54" height="54" alt="" />
+          <div><h2>Bot de Discord</h2>
+            <p class="muted">Consulta el estado, enciende, apaga y recarga con CoDi sin salir de Discord. Las respuestas solo las ves tú.</p></div>
+        </div>
+
+        <div id="discord-guide" class="card stack">
+          <h3 style="margin:0">Cómo agregar el bot</h3>
+          <ol class="guide">
+            <li><b>Abre la invitación.</b> Se abre Discord, en el navegador o en la app; inicia sesión si te lo pide.
+              <div><a class="btn primary" id="discord-invite" target="_blank" rel="noopener">Agregar el bot a Discord</a></div></li>
+            <li><b>Elige "Agregar a mis aplicaciones"</b> y toca <b>Autorizar</b>. Así usas los comandos en cualquier
+              chat, incluso en mensajes directos, y nadie más ve las respuestas.</li>
+            <li><b>Genera tu código</b> con el botón de abajo. Vence en 10 minutos y sirve una sola vez.</li>
+            <li><b>En Discord escribe <code>/vincular</code></b>, pega el código en la opción <i>codigo</i> y envía.</li>
+            <li><b>Listo.</b> Prueba <code>/estado</code> para ver tu servidor.</li>
+          </ol>
+        </div>
+
+        <div id="discord-card" class="card stack">
+          <div id="discord-unlinked" class="stack">
+            <h3 style="margin:0">Vincula tu cuenta</h3>
+            <div class="row"><button type="button" class="primary" id="btn-discord-code">Generar código</button></div>
+            <div id="discord-code-box" class="notice info" hidden>
+              <div><b class="discord-code" id="discord-code"></b>
+                <div class="small">Escribe <code id="discord-cmd"></code> en Discord. Vence en 10 minutos y sirve una sola vez.</div></div>
+            </div>
+          </div>
+          <div id="discord-linked" class="row" style="align-items:center" hidden>
+            <div class="grow">Vinculado con <b id="discord-name"></b>.</div>
+            <button type="button" class="ghost" id="btn-discord-unlink">Desvincular</button>
+          </div>
+        </div>
+
+        <div class="card stack">
+          <h3 style="margin:0">Comandos</h3>
+          <div class="discord-commands">
+            <div><code>/estado</code><span>Si está encendido, la dirección para conectarte, lo que llevas gastado y para cuánto te alcanza.</span></div>
+            <div><code>/encender</code><span>Elige mundo y plantilla (se autocompletan); plan, modo, versión y tiempo sin jugadores son opcionales.</span></div>
+            <div><code>/apagar</code><span>Guarda tu mundo y apaga el servidor.</span></div>
+            <div><code>/recargar</code><span>Te manda el QR de CoDi para recargar de $10.00MXN a $1,000.00MXN.</span></div>
+            <div><code>/saldo</code><span>Tu saldo actual.</span></div>
+            <div><code>/desvincular</code><span>Quita el acceso del bot a tu cuenta.</span></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    Spawn Cloud · Hecho en México ·
+    <span>No es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.</span>
+  </footer>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+  <dialog id="confirm" class="modal confirm">
+    <form method="dialog">
+      <div class="modal-head"><img class="ico" id="confirm-icon" src="img/icons/warning.png" width="40" height="40" alt="" />
+        <h3 id="confirm-title">¿Seguro?</h3></div>
+      <p id="confirm-text"></p>
+      <label id="confirm-field" class="confirm-field" hidden><span id="confirm-label"></span>
+        <input type="text" id="confirm-input" maxlength="60" autocomplete="off" /></label>
+      <div class="row end">
+        <button value="cancel" id="confirm-cancel">Cancelar</button>
+        <button value="ok" class="primary" id="confirm-ok">Aceptar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Términos y condiciones del almacenamiento -->
+  <dialog id="storage-terms" class="modal" aria-labelledby="storage-terms-title">
+    <div class="modal-head">
+      <img class="ico" src="img/icons/terms.png" width="44" height="44" alt="" />
+      <h2 id="storage-terms-title">Términos y condiciones del almacenamiento</h2>
+    </div>
+    <ul>
+      <li><b>1 GB gratis para siempre.</b> Cuenta todo lo que guardas: mundos y copias de seguridad.</li>
+      <li><b>GB adicionales:</b> cada uno cuesta $2.00MXN por 30 días y se descuenta de tu saldo al reservarlo.</li>
+      <li>Si reservas más GB a mitad del periodo, pagas solo los días que faltan y vencen en la misma fecha que los primeros.</li>
+      <li><b>Renovación automática:</b> al vencer se cobra otro periodo de tu saldo, con los GB que elegiste renovar
+        (o los que ocupes, si es más).</li>
+      <li>Si tu saldo no alcanzará, te avisamos por correo <b>3 días antes</b> del vencimiento.</li>
+      <li class="danger-text"><b>Si al vencer no alcanza tu saldo,</b> se borran todas tus copias de seguridad y tus mundos hasta dejar
+        solo uno que quepa en el GB gratis (el que guardaste más recientemente). Si ninguno cabe, se borran todos.
+        No se puede deshacer.</li>
+      <li>Si un guardado de tu mundo no cabe en tu espacio, se descarta y conservas la versión anterior.</li>
+    </ul>
+    <form method="dialog"><button class="primary" value="ok">Entendido</button></form>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden><span id="toast-text"></span><button class="ghost" id="toast-close">✕</button></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

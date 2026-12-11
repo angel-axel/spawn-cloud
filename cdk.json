@@ -1,0 +1,21 @@
+{
+  "app": "python app.py",
+  "watch": {
+    "include": ["**"],
+    "exclude": ["README.md", "cdk*.json", "**/__pycache__", ".venv"]
+  },
+  "context": {
+    "domain_name": "app.tudominio.com",
+    "hosted_zone_name": "tudominio.com",
+    "hosted_zone_id": "Z0000000000000000000",
+    "cognito_domain_prefix": "spawncloud-login",
+    "min_recharge_mxn": "10",
+    "max_recharge_mxn": "1000",
+    "ai_model_id": "us.anthropic.claude-haiku-5-5",
+    "reconcile_every_minutes": 10,
+    "ses_domain": "tudominio.com",
+    "ses_from_address": "avisos@tudominio.com",
+    "discord_application_id": "",
+    "discord_public_key": ""
+  }
+}
