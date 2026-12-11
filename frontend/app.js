@@ -863,7 +863,7 @@ async function loadModpacks() {
 }
 
 // ---------- plantillas de configuración ----------
-// Íconos propios para cada opción (tools/icons.py)
+// Íconos propios para cada opción (tools/build_icons.py)
 const OPTION_ICON = {
   motd: 'chat', 'max-players': 'players', 'force-gamemode': 'pin', pvp: 'pvp', 'allow-flight': 'wing',
   'allow-nether': 'flame', 'enable-command-block': 'terminal', 'spawn-protection': 'shield',
